@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">BiometricKeyInvalidate</string>
+
+    <!-- App titles -->
+    <string name="title_home">Biometric Key Invalidate</string>
+    <string name="title_basic_prompt">Basic Biometric Prompt</string>
+    <string name="title_keystore_prompt">Keystore-bound Prompt</string>
+
+    <!-- Home -->
+    <string name="home_title">Biometric flows at a glance</string>
+    <string name="home_description">Explore how Android delivers biometric authentication, with and without keys bound to enrollment state.</string>
+    <string name="home_steps_title">Try it yourself</string>
+    <string name="home_step_one">Launch the basic flow and authenticate.</string>
+    <string name="home_step_two">Create and authenticate with the keystore-bound key.</string>
+    <string name="home_step_three">Enroll another fingerprint in Settings, then revisit the keystore flow.</string>
+    <string name="home_basic_title">Basic fingerprint prompt</string>
+    <string name="home_basic_description">Uses Android\u2019s BiometricPrompt with no keystore binding. Adding new fingerprints keeps previously granted access valid.</string>
+    <string name="home_basic_button">Practice basic prompt</string>
+    <string name="home_keystore_title">Keystore-bound fingerprint</string>
+    <string name="home_keystore_description">Generates an AES key that requires biometric authentication and is invalidated when enrollment changes.</string>
+    <string name="home_keystore_button">Try keystore-bound prompt</string>
+
+    <!-- Common -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_confirm">Confirm</string>
+    <string name="common_cancelled">Authentication cancelled</string>
+
+    <!-- Basic biometric screen -->
+    <string name="basic_title">Basic biometric authentication</string>
+    <string name="basic_description">Authenticate with the system prompt without touching the Android Keystore. This flow keeps working even if new biometrics are enrolled.</string>
+    <string name="basic_prompt_button">Authenticate</string>
+    <string name="basic_prompt_title">Fingerprint unlock</string>
+    <string name="basic_prompt_subtitle">Demo prompt</string>
+    <string name="basic_prompt_description">Touch the fingerprint sensor to continue.</string>
+    <string name="basic_prompt_success">You authenticated successfully.</string>
+    <string name="basic_prompt_cancelled">Prompt dismissed.</string>
+    <string name="basic_prompt_lockout">Too many failed attempts. Try again later or use device credential.</string>
+    <string name="basic_prompt_no_biometrics">No biometrics enrolled. Add one in system settings.</string>
+    <string name="basic_prompt_hw_unavailable">Biometric hardware is temporarily unavailable.</string>
+    <string name="basic_available_title">Ready to authenticate</string>
+    <string name="basic_available_body">The device reports a strong biometric sensor with at least one enrollment.</string>
+    <string name="basic_unknown_title">Status unknown</string>
+    <string name="basic_unknown_body">The system is not sure if biometrics are available. Try invoking the prompt to confirm.</string>
+    <string name="basic_none_enrolled_title">No biometrics enrolled</string>
+    <string name="basic_none_enrolled_body">Ask the user to enroll a fingerprint, face, or other biometric in system settings.</string>
+    <string name="basic_hw_unavailable_title">Hardware unavailable</string>
+    <string name="basic_hw_unavailable_body">The sensor is currently busy or offline. Wait and retry.</string>
+    <string name="basic_no_hardware_title">No biometric hardware</string>
+    <string name="basic_no_hardware_body">This device does not expose a biometric sensor, so the prompt cannot be displayed.</string>
+    <string name="basic_security_update_title">Security update required</string>
+    <string name="basic_security_update_body">A system security update is required before biometrics can be used again.</string>
+
+    <!-- Keystore screen -->
+    <string name="keystore_title">Keystore-bound biometrics</string>
+    <string name="keystore_description">This flow stores an AES key inside the Android Keystore. The key requires biometric authentication and is invalidated when enrollment changes.</string>
+    <string name="keystore_prompt_button">Authenticate with key</string>
+    <string name="keystore_prompt_title">Unlock keystore key</string>
+    <string name="keystore_prompt_subtitle">Biometric required</string>
+    <string name="keystore_prompt_description">Authenticate to use the AES key that is bound to current biometric enrollment.</string>
+    <string name="keystore_prompt_success">Keystore key unlocked and used successfully.</string>
+    <string name="keystore_prompt_lockout">Biometrics locked out. Wait or use device credential to reset.</string>
+    <string name="keystore_prompt_invalidated">Key permanently invalidated. Re-create it after verifying the demo PIN.</string>
+    <string name="keystore_prompt_generic_error">Something went wrong. Try again.</string>
+    <string name="keystore_decrypt_button">Decrypt latest payload</string>
+    <string name="keystore_decrypt_success">Payload decrypted successfully.</string>
+    <string name="keystore_pin_button">Enter demo PIN (1234)</string>
+    <string name="keystore_pin_title">Demo PIN required</string>
+    <string name="keystore_pin_message">Enter 1234 to simulate a device credential check and recreate the key.</string>
+    <string name="keystore_pin_success">Demo PIN accepted. A fresh key is ready.</string>
+    <string name="keystore_pin_error">Incorrect PIN. Try again.</string>
+    <string name="keystore_status_missing">No key yet</string>
+    <string name="keystore_status_missing_body">Press authenticate to generate the key for the first time. It will be stored securely in the Android Keystore.</string>
+    <string name="keystore_status_ready">Key ready</string>
+    <string name="keystore_status_ready_body">The key exists and will require biometric authentication for every use.</string>
+    <string name="keystore_status_invalid">Key invalidated</string>
+    <string name="keystore_status_invalid_body">The key was invalidated, most likely because biometric enrollment changed. Recreate it after PIN verification.</string>
+    <string name="keystore_status_error">Key error</string>
+    <string name="keystore_encryption_title">Latest encryption demo</string>
+    <string name="keystore_encryption_ciphertext">Cipher text (Base64): %1$s</string>
+    <string name="keystore_encryption_plaintext">Decrypted payload: %1$s</string>
+</resources>
